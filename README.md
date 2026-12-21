@@ -201,6 +201,7 @@ A curated list of awesome Claude Code skills, resources, and tools for customizi
 * [obra/superpowers](https://github.com/obra/superpowers) - Core skill bundle for software engineering covering TDD, debugging, review, and collaboration.
 * [sanjay3290/ai-skills](https://github.com/sanjay3290/ai-skills) - 19 skills covering databases, AI agents, Google Workspace, media, and enterprise tools.
 * [travisvn/awesome-claude-skills](https://github.com/travisvn/awesome-claude-skills) - Curated list of Claude Skills, resources, and tools for customizing Claude AI workflows.
+* [The-Web-Scraping-Insider/awesome-web-scraping-skills](https://github.com/The-Web-Scraping-Insider/awesome-web-scraping-skills) - Curated list of Agent Skills for web scraping, crawling and browser automation.
 
 ---
 
